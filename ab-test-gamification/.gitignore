@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+
+# Артефакты (генерируются ноутбуком)
+images/*.png
+notebooks/ab_test_analysis_executed.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
