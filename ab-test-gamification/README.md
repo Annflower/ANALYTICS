@@ -23,7 +23,7 @@
 Matplotlib/Seaborn.
 
 **Полный разбор** — в
-[`notebooks/ab_test_analysis.ipynb`](notebooks/ab_test_analysis.ipynb)
+[`notebooks/ab_test_analysis_executed.ipynb`](notebooks/ab_test_analysis_executed.ipynb) — все ячейки выполнены
 (все ячейки выполнены).
 
 ---
@@ -264,6 +264,7 @@ ab_test_project/
 [NumPy](https://numpy.org) · [Matplotlib](https://matplotlib.org) ·
 [Seaborn](https://seaborn.pydata.org) · [SciPy](https://scipy.org) ·
 [Statsmodels](https://www.statsmodels.org) · [Jupyter](https://jupyter.org)
+
 
 
 

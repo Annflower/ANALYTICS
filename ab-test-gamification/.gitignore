@@ -13,10 +13,6 @@ env/
 # Streamlit
 .streamlit/
 
-# Артефакты (генерируются ноутбуком)
-images/*.png
-notebooks/ab_test_analysis_executed.ipynb
-
 # OS
 .DS_Store
 Thumbs.db
